@@ -2,6 +2,19 @@
 
 Professional certificates and course credentials earned by Kassem Kallas.
 
+## Degrees
+
+| Degree | Institution | Date | Document |
+|---|---|---|---|
+| Habilitation à Diriger des Recherches (HDR), Computer Engineering, Automation and Signal Processing | Université de Brest | Sep 2025 | — |
+| [Executive MBA in Strategic Leadership](EMBA_certificate_degree.pdf) | Valar Institute, Quantic School of Business & Technology | Apr 2024 | [parchment.com/verify](https://www.parchment.com/u/s/2RQV) |
+| PhD in Information Engineering and Science | University of Siena | Apr 2017 | — |
+| Second-level Master in Wireless Systems and Related Technologies | Politecnico di Torino | Sep 2013 | — |
+| [MS in Computer and Communication Engineering](KASSEM%20KALLAS%20MS%20CERTIFICATION.pdf) | Lebanese International University | Jun 2012 | PDF |
+| [BS in Communication Engineering](KASSEM%20KALLAS%20BS%20certification.pdf) | Lebanese International University | Feb 2010 | PDF |
+
+## Online certificates
+
 | Certificate | Issuer | Date | Verify |
 |---|---|---|---|
 | [Google Project Management Professional Certificate](Coursera%202S0FA5AF7RBF.pdf) (7 courses) | Google, via Coursera | Nov 2026 | [coursera.org/verify](https://coursera.org/verify/professional-cert/2S0FA5AF7RBF) |
